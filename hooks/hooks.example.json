@@ -1,0 +1,19 @@
+{
+  "description": "Skill Guard · 阻止常见的直接安装和下载命令，要求先运行安全检查",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|mcp__[^ ]*skill[^ ]*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/absolute/path/to/python -I -B -S -X utf8 /absolute/path/to/.codex/hooks/skill_guard_pretool.py",
+            "timeout": 5,
+            "statusMessage": "Skill Guard · 检查安装命令"
+          }
+        ]
+      }
+    ]
+  }
+}
+
