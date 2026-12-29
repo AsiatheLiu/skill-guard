@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文自然润色"
+  short_description: "减少中文写作中的套话和模板感，按文体保留作者语气、事实与分寸"
+  default_prompt: "使用 $natural-writing-zh 润色下文，减少套话，保留我的语气、事实和原意。"
